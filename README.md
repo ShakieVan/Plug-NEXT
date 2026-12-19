@@ -62,7 +62,8 @@ Internet und sucht deshalb auch nicht nach Updates.
 - **Schalten mit Laufzeit:** ein Tipp auf die Karte oder die Powertaste für
   die Standard-Dauer, Schnellwahl für bis zu drei eigene Zeiten, sonst Räder
   für Stunden und Minuten in 5-Minuten-Schritten.
-- **Ablaufbalken:** Der Hintergrund der Karte läuft mit der Restzeit ab.
+- **Ablaufbalken:** Der Hintergrund der Karte läuft mit der Restzeit ab –
+  ebenso jede Zeile im Widget.
 - **Alarm, wenn die Zeit um ist:** je Gerät einschaltbar, mit eigenem Ton,
   Vibration und Schlummern, auch über dem Sperrbildschirm. Praktisch für die
   Waschmaschine: einschalten heißt zugleich Wecker stellen.
@@ -71,7 +72,7 @@ Internet und sucht deshalb auch nicht nach Updates.
   je Dose). Das eigene Zweithandy bekommt eine Kopie. Mehrere Geräte passen in
   einen Code.
 - **Widget:** durchsichtige Geräteliste für den Startbildschirm, ein Tipp
-  schaltet.
+  schaltet, ein Balken zeigt die Restzeit.
 - **Reihenfolge** der Geräte per Ziehen, in App und Widget.
 - **Rückfrage vor dem Ausschalten**, solange Zeit läuft (je Gerät
   einschaltbar).
